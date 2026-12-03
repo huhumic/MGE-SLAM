@@ -1,0 +1,12 @@
+dataset_name: 'scared'
+eval_stride: 5
+eval_offset: 4
+camera_params:
+  image_height: 512
+  image_width: 640
+  fx: 1.0
+  fy: 1.0
+  cx: 0.0
+  cy: 0.0
+  png_depth_scale: 128.0
+  crop_edge: 0

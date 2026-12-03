@@ -1,0 +1,338 @@
+{
+  "schema_version": 1,
+  "method_name": "MGE-SLAM",
+  "created_utc": "2026-12-02T21:06:37.480098+00:00",
+  "purpose": "Minimal core staging from the current METHOD_CORE overlay. This manifest does not assert exact reproduction of historical C204 Full runs.",
+  "source_overlay_root": "METHOD_CORE_20261127/src",
+  "staged_core_root": "core",
+  "copied_file_count": 20,
+  "copied_source_bytes": 260558,
+  "copied_staged_bytes": 260538,
+  "files": [
+    {
+      "staged_path": "core/datasets/gradslam_datasets/__init__.py",
+      "source_sha256": "5317ee418e36578df0095637f205f7d3631a32c70ba78de6ba6340c96011c7a2",
+      "staged_sha256": "5317ee418e36578df0095637f205f7d3631a32c70ba78de6ba6340c96011c7a2",
+      "source_size_bytes": 212,
+      "staged_size_bytes": 212,
+      "portability_changes": [],
+      "source_path": "METHOD_CORE_20261127/src/datasets/gradslam_datasets/__init__.py"
+    },
+    {
+      "staged_path": "core/datasets/gradslam_datasets/c3vd.py",
+      "source_sha256": "13c3cedf613475c057c6bc4f9bd148b1eaf6bad56e18dc1446024e3782be561c",
+      "staged_sha256": "13c3cedf613475c057c6bc4f9bd148b1eaf6bad56e18dc1446024e3782be561c",
+      "source_size_bytes": 4513,
+      "staged_size_bytes": 4513,
+      "portability_changes": [],
+      "source_path": "METHOD_CORE_20261127/src/datasets/gradslam_datasets/c3vd.py"
+    },
+    {
+      "staged_path": "core/datasets/gradslam_datasets/scared.py",
+      "source_sha256": "42051efd51d16e280d7b353157715ecd4fd7183f9990fc80884d9c91b084dafe",
+      "staged_sha256": "42051efd51d16e280d7b353157715ecd4fd7183f9990fc80884d9c91b084dafe",
+      "source_size_bytes": 4187,
+      "staged_size_bytes": 4187,
+      "portability_changes": [],
+      "source_path": "METHOD_CORE_20261127/src/datasets/gradslam_datasets/scared.py"
+    },
+    {
+      "staged_path": "core/scripts/main.py",
+      "source_sha256": "6b27e5ef766ae4d0c0231040d95c103904528202cb11dcc2775009ad97e13b38",
+      "staged_sha256": "ae45651ffdfc05c363be70775fab0b2edd7b569184ed0a756fa09e6a685c45a5",
+      "source_size_bytes": 166499,
+      "staged_size_bytes": 166479,
+      "portability_changes": [
+        {
+          "kind": "import_path_portability",
+          "source_line": 1284,
+          "before": "frame_checkpoint import search path used an absolute local protocol tools directory (omitted from public manifest)",
+          "after": "    _checkpoint_sys.path.append(os.path.abspath(os.path.join(_BASE_DIR, '..', 'tools')))",
+          "effect": "Resolve frame_checkpoint from the repository tools directory; no algorithm or configuration changes."
+        }
+      ],
+      "source_path": "METHOD_CORE_20261127/src/scripts/main.py"
+    },
+    {
+      "staged_path": "core/utils/candidate_gaussians.py",
+      "source_sha256": "2e03516fd32fae6be664f8e5874dddf678c583d4e1c9489f160cf3ff3f32e0c9",
+      "staged_sha256": "2e03516fd32fae6be664f8e5874dddf678c583d4e1c9489f160cf3ff3f32e0c9",
+      "source_size_bytes": 5701,
+      "staged_size_bytes": 5701,
+      "portability_changes": [],
+      "source_path": "METHOD_CORE_20261127/src/utils/candidate_gaussians.py"
+    },
+    {
+      "staged_path": "core/utils/eval_helpers.py",
+      "source_sha256": "5d61759c4ee2092a90a375015e0725d09312ef0804143dec2bf2341456fc23f2",
+      "staged_sha256": "5d61759c4ee2092a90a375015e0725d09312ef0804143dec2bf2341456fc23f2",
+      "source_size_bytes": 23670,
+      "staged_size_bytes": 23670,
+      "portability_changes": [],
+      "source_path": "METHOD_CORE_20261127/src/utils/eval_helpers.py"
+    },
+    {
+      "staged_path": "core/utils/holdout_protocol.py",
+      "source_sha256": "900bd251a31488c373a12e19b884c00063a4ce6a4b75e038400340721261b641",
+      "staged_sha256": "900bd251a31488c373a12e19b884c00063a4ce6a4b75e038400340721261b641",
+      "source_size_bytes": 572,
+      "staged_size_bytes": 572,
+      "portability_changes": [],
+      "source_path": "METHOD_CORE_20261127/src/utils/holdout_protocol.py"
+    },
+    {
+      "staged_path": "core/utils/keyframe_selection.py",
+      "source_sha256": "ae5c5aaf2a121bef56f4d095aff417881fc8522840caac79fda7272a730e7c63",
+      "staged_sha256": "ae5c5aaf2a121bef56f4d095aff417881fc8522840caac79fda7272a730e7c63",
+      "source_size_bytes": 9722,
+      "staged_size_bytes": 9722,
+      "portability_changes": [],
+      "source_path": "METHOD_CORE_20261127/src/utils/keyframe_selection.py"
+    },
+    {
+      "staged_path": "core/utils/long_horizon_guard.py",
+      "source_sha256": "01dd55a9701862cb3d31e24d151cf1328f364ea259915395332ab0e5b7a25def",
+      "staged_sha256": "01dd55a9701862cb3d31e24d151cf1328f364ea259915395332ab0e5b7a25def",
+      "source_size_bytes": 7151,
+      "staged_size_bytes": 7151,
+      "portability_changes": [],
+      "source_path": "METHOD_CORE_20261127/src/utils/long_horizon_guard.py"
+    },
+    {
+      "staged_path": "core/utils/observation_adaptive_tracking.py",
+      "source_sha256": "290506491e9ee375ec92f576519dbc296e35324a61851a643785bf8ff53f4d58",
+      "staged_sha256": "290506491e9ee375ec92f576519dbc296e35324a61851a643785bf8ff53f4d58",
+      "source_size_bytes": 2220,
+      "staged_size_bytes": 2220,
+      "portability_changes": [],
+      "source_path": "METHOD_CORE_20261127/src/utils/observation_adaptive_tracking.py"
+    },
+    {
+      "staged_path": "core/utils/observation_support.py",
+      "source_sha256": "a376c31b67596c8af31290ce8b00ae7492f8a144738b93f47cbb12dad2d4d196",
+      "staged_sha256": "a376c31b67596c8af31290ce8b00ae7492f8a144738b93f47cbb12dad2d4d196",
+      "source_size_bytes": 425,
+      "staged_size_bytes": 425,
+      "portability_changes": [],
+      "source_path": "METHOD_CORE_20261127/src/utils/observation_support.py"
+    },
+    {
+      "staged_path": "core/utils/online_flow_constraint.py",
+      "source_sha256": "9c9321c2dc6beebae32450e9dc24b7b70f5434590a76c5221105038d53d23abe",
+      "staged_sha256": "9c9321c2dc6beebae32450e9dc24b7b70f5434590a76c5221105038d53d23abe",
+      "source_size_bytes": 5528,
+      "staged_size_bytes": 5528,
+      "portability_changes": [],
+      "source_path": "METHOD_CORE_20261127/src/utils/online_flow_constraint.py"
+    },
+    {
+      "staged_path": "core/utils/radial_appearance.py",
+      "source_sha256": "1f15d5d72d3270fc763c9fbe664d61e00abf3978bb93f595043991e3b07f2bf0",
+      "staged_sha256": "1f15d5d72d3270fc763c9fbe664d61e00abf3978bb93f595043991e3b07f2bf0",
+      "source_size_bytes": 1418,
+      "staged_size_bytes": 1418,
+      "portability_changes": [],
+      "source_path": "METHOD_CORE_20261127/src/utils/radial_appearance.py"
+    },
+    {
+      "staged_path": "core/utils/reliability.py",
+      "source_sha256": "ad5e89e7cb627acb0741a2a614f77287b1836fa2d71f68335a6a8d643dc8c4d8",
+      "staged_sha256": "ad5e89e7cb627acb0741a2a614f77287b1836fa2d71f68335a6a8d643dc8c4d8",
+      "source_size_bytes": 1036,
+      "staged_size_bytes": 1036,
+      "portability_changes": [],
+      "source_path": "METHOD_CORE_20261127/src/utils/reliability.py"
+    },
+    {
+      "staged_path": "core/utils/slam_external.py",
+      "source_sha256": "4b7c5eb72578321a941baa8ea6af604cd695fab026a71473aa14b74e78ab2f0a",
+      "staged_sha256": "4b7c5eb72578321a941baa8ea6af604cd695fab026a71473aa14b74e78ab2f0a",
+      "source_size_bytes": 14699,
+      "staged_size_bytes": 14699,
+      "portability_changes": [],
+      "source_path": "METHOD_CORE_20261127/src/utils/slam_external.py"
+    },
+    {
+      "staged_path": "core/utils/stage_profiler.py",
+      "source_sha256": "eacd207d7fa11113e875be1a1fa6211e2c3a2fbb24fb075e30dae521fe7a2cac",
+      "staged_sha256": "eacd207d7fa11113e875be1a1fa6211e2c3a2fbb24fb075e30dae521fe7a2cac",
+      "source_size_bytes": 2467,
+      "staged_size_bytes": 2467,
+      "portability_changes": [],
+      "source_path": "METHOD_CORE_20261127/src/utils/stage_profiler.py"
+    },
+    {
+      "staged_path": "core/utils/surface_normals.py",
+      "source_sha256": "567c3777e4d03bc9487e6d9b71ca3d049aa39b67c07cd3b1b3c2ef4d68716f71",
+      "staged_sha256": "567c3777e4d03bc9487e6d9b71ca3d049aa39b67c07cd3b1b3c2ef4d68716f71",
+      "source_size_bytes": 1557,
+      "staged_size_bytes": 1557,
+      "portability_changes": [],
+      "source_path": "METHOD_CORE_20261127/src/utils/surface_normals.py"
+    },
+    {
+      "staged_path": "core/utils/temporal_pose_candidate.py",
+      "source_sha256": "4ddcfdd6427654e78925842004147f85772ad15c65f00df3f28ba634e6a39314",
+      "staged_sha256": "4ddcfdd6427654e78925842004147f85772ad15c65f00df3f28ba634e6a39314",
+      "source_size_bytes": 2271,
+      "staged_size_bytes": 2271,
+      "portability_changes": [],
+      "source_path": "METHOD_CORE_20261127/src/utils/temporal_pose_candidate.py"
+    },
+    {
+      "staged_path": "core/utils/tracking_diagnostics.py",
+      "source_sha256": "0c42a67233597535b779ae7ef9397a1eb05f78d43c67bd213ea5174fc56485d7",
+      "staged_sha256": "0c42a67233597535b779ae7ef9397a1eb05f78d43c67bd213ea5174fc56485d7",
+      "source_size_bytes": 2455,
+      "staged_size_bytes": 2455,
+      "portability_changes": [],
+      "source_path": "METHOD_CORE_20261127/src/utils/tracking_diagnostics.py"
+    },
+    {
+      "staged_path": "tools/frame_checkpoint.py",
+      "source_sha256": "e6d0cf3fceecc744b761debeb9c081d535b5eeab072a797d21986cea1109b2ba",
+      "staged_sha256": "e6d0cf3fceecc744b761debeb9c081d535b5eeab072a797d21986cea1109b2ba",
+      "source_size_bytes": 4255,
+      "staged_size_bytes": 4255,
+      "portability_changes": [],
+      "source_path": "tools/frame_checkpoint.py"
+    }
+  ],
+  "external_base_dependency": {
+    "repository_url": "https://github.com/Loping151/EndoGSLAM.git",
+    "repository_url_evidence": "local upstream .git/config remote URL (configuration file is not bundled)",
+    "commit": "37b07fb90f216562b4bd27c4cea2c2fa8dc14e34",
+    "reason_not_copied": "No LICENSE file was found at the local upstream/worktree root; the parent task will provide an external upstream installation/runtime wrapper.",
+    "required_modules": [
+      {
+        "module": "datasets.gradslam_datasets.basedataset",
+        "upstream_path": "datasets/gradslam_datasets/basedataset.py",
+        "sha256": "01ebae9719c027e268d4e834cb7934b9b0f4bfafc470185972a499e834023e8f",
+        "matches_pinned_upstream_commit": true,
+        "source_reference": "https://github.com/Loping151/EndoGSLAM/blob/37b07fb90f216562b4bd27c4cea2c2fa8dc14e34/datasets/gradslam_datasets/basedataset.py"
+      },
+      {
+        "module": "datasets.gradslam_datasets.dataconfig",
+        "upstream_path": "datasets/gradslam_datasets/dataconfig.py",
+        "sha256": "4eb6ebdb22fb3f597779528b541ab555fd54e2442acff056ba38cb1402ebb1d2",
+        "matches_pinned_upstream_commit": true,
+        "source_reference": "https://github.com/Loping151/EndoGSLAM/blob/37b07fb90f216562b4bd27c4cea2c2fa8dc14e34/datasets/gradslam_datasets/dataconfig.py"
+      },
+      {
+        "module": "datasets.gradslam_datasets.datautils",
+        "upstream_path": "datasets/gradslam_datasets/datautils.py",
+        "sha256": "7867692cfa157e410ede7bbe9eaf2b990612b2ffb9ab14d5c17a9b5f90c86a3d",
+        "matches_pinned_upstream_commit": true,
+        "source_reference": "https://github.com/Loping151/EndoGSLAM/blob/37b07fb90f216562b4bd27c4cea2c2fa8dc14e34/datasets/gradslam_datasets/datautils.py"
+      },
+      {
+        "module": "datasets.gradslam_datasets.endoslam",
+        "upstream_path": "datasets/gradslam_datasets/endoslam.py",
+        "sha256": "17280614bb2917d8025116b57faddd93c6c5b0f7b3de9c48f0ac3335d57ffe1e",
+        "matches_pinned_upstream_commit": true,
+        "source_reference": "https://github.com/Loping151/EndoGSLAM/blob/37b07fb90f216562b4bd27c4cea2c2fa8dc14e34/datasets/gradslam_datasets/endoslam.py"
+      },
+      {
+        "module": "datasets.gradslam_datasets.geometryutils",
+        "upstream_path": "datasets/gradslam_datasets/geometryutils.py",
+        "sha256": "8dc12e65510b971ff982d3a3f2128e8dbeb1958a5fcb6a18ff1d8ed4c3880d46",
+        "matches_pinned_upstream_commit": true,
+        "source_reference": "https://github.com/Loping151/EndoGSLAM/blob/37b07fb90f216562b4bd27c4cea2c2fa8dc14e34/datasets/gradslam_datasets/geometryutils.py"
+      },
+      {
+        "module": "utils.common_utils",
+        "upstream_path": "utils/common_utils.py",
+        "sha256": "b1afeef2fe5f4d85f0b3893af36adab78340c3becc4a0714eb12aa8ccc81d89c",
+        "matches_pinned_upstream_commit": true,
+        "source_reference": "https://github.com/Loping151/EndoGSLAM/blob/37b07fb90f216562b4bd27c4cea2c2fa8dc14e34/utils/common_utils.py"
+      },
+      {
+        "module": "utils.recon_helpers",
+        "upstream_path": "utils/recon_helpers.py",
+        "sha256": "ce00e0957eeedfcb14b2ffb84e8b2bbb919a0a4b56eb355c1e4ecac2da0162d1",
+        "matches_pinned_upstream_commit": true,
+        "source_reference": "https://github.com/Loping151/EndoGSLAM/blob/37b07fb90f216562b4bd27c4cea2c2fa8dc14e34/utils/recon_helpers.py"
+      },
+      {
+        "module": "utils.slam_helpers",
+        "upstream_path": "utils/slam_helpers.py",
+        "sha256": "d7900ba79d56a3ee1cce27308ebd37157a809bdbeffd3ccfd6bfb6879ac0a784",
+        "matches_pinned_upstream_commit": true,
+        "source_reference": "https://github.com/Loping151/EndoGSLAM/blob/37b07fb90f216562b4bd27c4cea2c2fa8dc14e34/utils/slam_helpers.py"
+      },
+      {
+        "module": "utils.time_helper",
+        "upstream_path": "utils/time_helper.py",
+        "sha256": "7423f55c313aa1c767ebe8a936b4db1a612091863144fd3249227699d58c2356",
+        "matches_pinned_upstream_commit": true,
+        "source_reference": "https://github.com/Loping151/EndoGSLAM/blob/37b07fb90f216562b4bd27c4cea2c2fa8dc14e34/utils/time_helper.py"
+      },
+      {
+        "module": "utils.vis_utils",
+        "upstream_path": "utils/vis_utils.py",
+        "sha256": "ac3263c4d1485f7bd586774b3323f7ffa9cb00367975d518707961222f0fbf49",
+        "matches_pinned_upstream_commit": true,
+        "source_reference": "https://github.com/Loping151/EndoGSLAM/blob/37b07fb90f216562b4bd27c4cea2c2fa8dc14e34/utils/vis_utils.py"
+      }
+    ]
+  },
+  "known_portability_boundaries": [
+    {
+      "path": "core/scripts/main.py",
+      "source_lines": [
+        1212,
+        1213,
+        1214
+      ],
+      "issue": "Optional descriptor_frontend assumes the old ../../third_party/EndoMD-SLAM tree. This branch is disabled in the selected C204/C287 configurations; source remains unchanged and no MASt3R code or weights are bundled."
+    },
+    {
+      "path": "core/scripts/main.py",
+      "source_lines": [
+        2730,
+        2735,
+        2736,
+        2750,
+        2751,
+        2760
+      ],
+      "issue": "Entrypoint takes a Python experiment config exporting config, group_name, and scene_name. Config paths/output paths are supplied by the separate portable config/wrapper work."
+    },
+    {
+      "path": "core/utils/eval_helpers.py",
+      "source_lines": [
+        17,
+        18,
+        19,
+        20
+      ],
+      "issue": "LPIPS AlexNet is initialized on CUDA at import time; this needs the external packages, CUDA, and model weights/cache even when final eval is skipped."
+    },
+    {
+      "path": "core/scripts/main.py",
+      "source_lines": [
+        1390,
+        1391
+      ],
+      "issue": "Current dual-reference fallback reference_lag=1 cannot establish the implicit value used by historical C3VD C204 Full logs. Historical exact-source/config reconstruction remains unproven."
+    },
+    {
+      "path": "core",
+      "issue": "The 10 upstream base modules and compiled depth Gaussian rasterizer are external dependencies; this overlay is not standalone until the parent installation/runtime wrapper is provided."
+    }
+  ],
+  "excluded_scope": [
+    "datasets and prepared/raw image/depth data",
+    "results and experiment runners/queues",
+    "checkpoints and model weights/caches",
+    "old config registries and machine connection information",
+    "compiled binaries and archived storage material"
+  ],
+  "validation": {
+    "python_ast_parse": "PASS for all copied Python files",
+    "only_modified_file": "core/scripts/main.py",
+    "only_modification": "frame_checkpoint import search path uses repository-relative tools",
+    "source_files_modified": false,
+    "runtime_execution_performed": false
+  }
+}

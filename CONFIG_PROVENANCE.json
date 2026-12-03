@@ -1,0 +1,26 @@
+{
+  "c3vd": {
+    "source_config": "selected historical execution log",
+    "source_log": "evaluation_results/mechanism_transfer_screen_20261119/logs/c204_c164_depth_early_reanchor_cecum_t1_b.log",
+    "source_log_sha256": "87c70e3975300aa8675abafd53741cf298b6769f1da747b223be0a87f1e4a42a",
+    "original_config_sha256": "bcfcbbeeb71218a3291eed2c90fa4d1c1dd42123c6ae1cbe90137c8fb4127a7f",
+    "changes": [
+      "portable input/output/calibration paths",
+      "sequence selected by launcher",
+      "descriptor_frontend explicitly disabled (selected path)",
+      "optional completed-frame serialization disabled; no optimization/loss/iteration changes"
+    ]
+  },
+  "scared": {
+    "source_config": "selected historical execution log",
+    "source_log": "evaluation_results/scared_c_all_continuous_holdout_20261123/dataset_1_keyframe_1/repeat_c287_untriggered_badcheck2_20261128/run.log",
+    "source_log_sha256": "93ec664bd08314e2197aa42533177a7866072c2ed6619c3b9eccec9c41fe8c0d",
+    "original_config_sha256": "615a07c338eccfdce78c04f1b927afd2763af506b7a313257d1946f097c22c35",
+    "changes": [
+      "portable input/output/calibration paths",
+      "sequence selected by launcher",
+      "descriptor_frontend explicitly disabled (selected path)",
+      "optional completed-frame serialization disabled; no optimization/loss/iteration changes"
+    ]
+  }
+}

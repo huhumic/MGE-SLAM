@@ -1,0 +1,14 @@
+# Install the CUDA-compatible torch/torchvision pair separately (see README).
+# This is a minimal dependency specification, not a validated fresh-install lockfile.
+numpy==1.26.4
+opencv-python==4.11.0.86
+Pillow>=10
+PyYAML>=6
+tqdm>=4.66
+matplotlib>=3.8
+kornia>=0.8,<0.9
+natsort>=8
+imageio>=2.34
+pytorch-msssim==1.0.0
+torchmetrics>=1.5,<2
+lpips==0.1.4

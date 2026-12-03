@@ -1,0 +1,11 @@
+{
+  "base": {
+    "repository": "https://github.com/Loping151/EndoGSLAM.git",
+    "commit": "37b07fb90f216562b4bd27c4cea2c2fa8dc14e34"
+  },
+  "rasterizer": {
+    "repository": "https://github.com/ingra14m/depth-diff-gaussian-rasterization.git",
+    "commit": "9055fcfdde3c08e0ed602ded03d4379ee90b8986",
+    "external": true
+  }
+}

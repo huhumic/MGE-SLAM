@@ -1,0 +1,7 @@
+{
+  "python": "3.10",
+  "torch": "2.6.0+cu118",
+  "torchvision": "0.21.0+cu118",
+  "numpy": "1.26.4",
+  "note": "Observed package versions, not a tested clean-install lock. requirements selects OpenCV 4.11 to avoid the observed OpenCV 5 / NumPy 1.x metadata conflict. CUDA execution of this portable package has not been tested."
+}
